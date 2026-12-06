@@ -1,3 +1,2 @@
-# my-portfolio
-my personal website, built with html and tailwind.
-it will contain every project I'll make in the future
+# **my-portfolio**
+my personal website. it will contain every project I'll make in the future. I plan on improving the site by adding ever project I made that I find special. for the moment I only haave the site, which was made with html and tailwind.
