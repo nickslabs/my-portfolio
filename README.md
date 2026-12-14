@@ -1,2 +1,2 @@
 # **my-portfolio**
-my personal website. it will contain every project I'll make in the future. I plan on improving the site by adding ever project I made that I find special. for the moment I only haave the site, which was made with html and tailwind.
+my personal website. it will contain every project I'll make in the future. I plan on improving the site by adding ever project I made that I find special. for the moment I only have the site, which was made with html and tailwind. I added an introduction of who I am and what I like to do. people can install it and run it locally on their pc or they can check the domain given by github: https://nickslabs.github.io/my-portfolio/
